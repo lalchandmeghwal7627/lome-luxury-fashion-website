@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections — LOME Luxury Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..600&amp;family=Poppins:wght@300;400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- STICKY NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </label>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collections.html" class="nav-link" aria-current="page">Collections</a>
+        <a href="men.html" class="nav-link">Men</a>
+        <a href="women.html" class="nav-link">Women</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+
+      <a href="index.html" class="brand-logo" aria-label="LOME Home">LOME</a>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" aria-label="Search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Account">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Shopping Bag">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 13H5L6 8z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="bag-count" aria-label="2 items in bag">2</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- COLLECTION HERO -->
+    <section class="page-hero" aria-label="Collections Hero">
+      <div class="hero-media">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBk3gIBcJbXKJ2tzfCVrNl2TFlowR2o1TqToFWg1jJ7bxwZtzuzSgBdPnwucFgeEZPAGmkNWSh28M9i1NgOFfLYcMx8GvaXUd9B-SZMBvCcMoHg69oPQzfpGmmrP2Ys7fM6Re6g8TjuE6mKdiuH-_boB-7oVWXPsR64cDrhr7YEdnIre5RxcSOwh17lR4ieyh08teW9FNyUJH1hsBKG8M43ytyZ6Q7pkeZGcGjWrvZuvig4TTKt6Fa0_UnL" alt="Models in LOME 2027 monochrome tailoring inside a travertine gallery">
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-eyebrow">Archive &amp; Runway — 2027</span>
+          <h1 class="hero-title">THE COLLECTIONS.</h1>
+          <p class="hero-subtitle">Architectural silhouettes, traceable natural fibers, and seasonal editions crafted in our Paris atelier.</p>
+          <div class="hero-cta-group">
+            <a href="#seasonal-edit" class="btn btn-light">Explore Collection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY STRIP -->
+    <div class="category-strip">
+      <div class="container">
+        <ul class="category-list" aria-label="Collection Categories">
+          <li><a href="#all-categories" class="category-pill is-active">All Collections</a></li>
+          <li><a href="#seasonal-edit" class="category-pill">New Arrivals</a></li>
+          <li><a href="men.html" class="category-pill">Menswear</a></li>
+          <li><a href="women.html" class="category-pill">Womenswear</a></li>
+          <li><a href="#outerwear-edit" class="category-pill">Outerwear</a></li>
+          <li><a href="#knitwear-edit" class="category-pill">Knitwear</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ALL FASHION CATEGORIES (Editorial Image Cards) -->
+    <section id="all-categories" class="section-pad">
+      <div class="container">
+        <header class="section-header">
+          <div>
+            <span class="eyebrow">Departments</span>
+            <h2 class="section-title">All Fashion Categories</h2>
+          </div>
+          <a href="index.html#trending" class="section-link">Back to Home</a>
+        </header>
+
+        <div class="collections-grid">
+          <a href="men.html" class="collection-card">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgPmGkkWVr6eeXsbnqFjBKzqENMv0EnrE5du1wOxFoazZTWJdgT8A6wdZw5cBLx10_S2OSzWBinhz3Iy23J_SWhNJPR1Ev2acYJ2MH0_an_-rd4MaEtSOo4TO-uUsT4eV1D1LqBqw74sPxh7MbpxtYTxTV5OttMlnBdQYKLaU1ZKT4JvS9Ps5lAhs3bG4paShvpgCvJj_dDZFycx5vv3PzhyLkaKYQbuTTfxWwlThSlrdKTY3nhpT9BrM" alt="Men&#39;s Tailoring">
+            <div class="collection-scrim" aria-hidden="true"></div>
+            <div class="collection-overlay">
+              <div>
+                <span class="collection-tag">Structured Forms</span>
+                <h3 class="collection-name">Men&#39;s Collection</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="women.html" class="collection-card">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrApcKWFKQUpT3rAiu9u6WIsEEPNA22Mzjl8uHw9yGVq_sMNU_i2-L3MfqTDu_Vx3yI1Xn8CpLUPELsVKDEuzSd0AkvROKvaMks73x48bn6RhqWqCOormUKfi9hRpKQspJkGu9pa2hy91M_dshNNLF1CnuObb6EMX8t4LehS5-bGBVi0ADgwxxWg2kz69N5qpny3YjrrAOaGDiw3qup7u-18_2oCr35TofUVcca1hoH0SIRgLE80A7aFOrMAbA" alt="Women&#39;s Collection">
+            <div class="collection-scrim" aria-hidden="true"></div>
+            <div class="collection-overlay">
+              <div>
+                <span class="collection-tag">Fluid Elegance</span>
+                <h3 class="collection-name">Women&#39;s Collection</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="#seasonal-edit" class="collection-card">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsC4NQBKXEJ_xuSyl5JxmIctbD7eGnc0fG_mJX89hcpKojz_k-4mFTU1hfDX5QWiJD2ALmNT93JIUTxYCxPKaKCoX52OejLWeKqtFxbYGwUHMRLCMJIatipv9bN9ys2VmJ5ZSnS0P960EgG_I5KiReDWkvncPI2LhWFwGbUSjFNJ4oZQSTOvFhOhTN0zQt5KpvDPur2fde4qdLfHqs2m6PuinXsNFEZf9SxL-7NE7dENK7eQvL-m49AinOg-X1K8bgAw" alt="New Arrivals 2027">
+            <div class="collection-scrim" aria-hidden="true"></div>
+            <div class="collection-overlay">
+              <div>
+                <span class="collection-tag">2027 Runway Drop</span>
+                <h3 class="collection-name">New Arrivals</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </a>
+
+          <a id="outerwear-edit" href="women.html" class="collection-card">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqRiuUFbKWNQzBuaHFUqf2n_8vGibjmgJ_r07NBrQ14x0ILaRsaBaVtKZEECBS_CEzwEZB-UQ4cgCW9g__g2yEQLv8KRgiFREQJfsb5Z92ARNjwRRwp4R3ZRRboKMBJnujIKGjJUGIf55_tCnw0Fpn_gisxBv8HRCyE8pDbJ8ODLgrjau0UpIZ0x8il1zhJnTwh-bYDHwL3uFXu7qhg4xQ7Tf_PBlQKznKwtVrKztixBinPbumCBE06RsggIUV" alt="Sculpted Camel Cashmere Outerwear">
+            <div class="collection-scrim" aria-hidden="true"></div>
+            <div class="collection-overlay">
+              <div>
+                <span class="collection-tag">Double-Faced Wool</span>
+                <h3 class="collection-name">Outerwear &amp; Coats</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </a>
+
+          <a id="knitwear-edit" href="men.html" class="collection-card">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbDwwYccPPQ0lIz4A_NjTmgkvFk_41vcNkt5K4Y6XYCmWBdtz2_4h9RnJSUEQEZ72krwXLgIP-cFk6SRebsTGv4wAiyJfvrHN8SrmieRubQuQX1b2RumZ02bz-U-FMMKq-xCgS0NO2fZDEjeg-5YxT4e1atfK4NwSuA3UgjznEGP7WflAScHCsBtweSmxMa3tSktkIDHHAw8TGqH_0C4pE_SwaaiBCv_C6wtXhsueiHeKvYjz9W8MYY58-n_tl" alt="Fine Merino and Cashmere Knitwear">
+            <div class="collection-scrim" aria-hidden="true"></div>
+            <div class="collection-overlay">
+              <div>
+                <span class="collection-tag">Merino &amp; Silk</span>
+                <h3 class="collection-name">Knitwear</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="about.html" class="collection-card">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBfeOSEqMSm9t9L1so7UrcNMV8938cLjrsix2q5LpyiJF1kerxeFycP9JTnN7krMmRByBQtodnEPX6xJ3Zxa5cS91AYwNmIiy1lNqvCFLSs1aykIzpph3Z9m77wMQvk7F0ROSfFM4106kN4_fDvE8_lPJwQingwfXcspqpJ5Xp5cMBs2mPdMFQLa5zAQgwAf3EUej2z1HDgV3BW_B7PJVFryApj5qTaSMB-29IzzyXyZq89Jtsw" alt="Atelier Editions">
+            <div class="collection-scrim" aria-hidden="true"></div>
+            <div class="collection-overlay">
+              <div>
+                <span class="collection-tag">Limited Numbered</span>
+                <h3 class="collection-name">Atelier Editions</h3>
+              </div>
+              <span class="collection-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS & SEASONAL COLLECTIONS -->
+    <section id="seasonal-edit" class="section-pad section-surface-low">
+      <div class="container">
+        <header class="section-header">
+          <div>
+            <span class="eyebrow">Seasonal Lookbook</span>
+            <h2 class="section-title">New Arrivals &amp; Seasonal Collections</h2>
+          </div>
+          <a href="women.html" class="section-link">Explore Women&#39;s</a>
+        </header>
+
+        <div class="story-grid">
+          <div class="story-media">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB38ode6r8_O3PbeVOJLbwL-VPh9Wj39lzKXSIer4sLUnn5bF8VT96iCqn9YIOyV3pzRKzMJz6Ny03i5KRhLUCecZJFcVGdsyqEAt_h6zMYisuSF6BrpO-CWgT9ypCLWWfll4Znpb0ehJy5xz48SJE7c42GcRoaecuoM4ccPieG-KKtRIV8XpCrP_3hLZgOt4edxHXrfPq2jbaqL5F_nVT_7Wz31WpPwJLasYIFv7LFXP_jcZDg2w" alt="Autumn Winter 2027 Capsule Collection">
+          </div>
+          <div class="story-content">
+            <span class="eyebrow">Capsule 04 — 2027</span>
+            <h2 class="story-title">MONOLITH IN MOTION.</h2>
+            <p class="story-copy">
+              Our Autumn/Winter 2027 capsule pairs architectural wool overcoats with fluid mulberry silk layers. Engineered in a disciplined palette of alabaster, stone beige, and deep charcoal for effortless cross-seasonal dressing.
+            </p>
+            <div class="hero-cta-group">
+              <a href="men.html" class="btn btn-primary">Explore Collection</a>
+              <a href="women.html" class="btn btn-outline-dark">Explore Women&#39;s</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">LOME</div>
+          <p class="footer-tagline">Architectural luxury essentials designed for modern living. Paris • Milan • Tokyo.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Client Care</h3>
+          <ul class="footer-links">
+            <li><a href="#support">Customer Support</a></li>
+            <li><a href="#shipping">Shipping &amp; Returns</a></li>
+            <li><a href="#sizing">Size Guide</a></li>
+            <li><a href="#care">Garment Care</a></li>
+            <li><a href="#atelier">Book an Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <div class="social-row">
+            <a href="#instagram" class="social-link" aria-label="LOME on Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg>
+            </a>
+            <a href="#twitter" class="social-link" aria-label="LOME on X">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16"></path><path d="M20 4L4 20"></path></svg>
+            </a>
+            <a href="#linkedin" class="social-link" aria-label="LOME on LinkedIn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2027 LOME Maison. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>
